@@ -1,0 +1,138 @@
+@import url('/bootstrap/css/bootstrap.min.css');
+@import url('/bootstrap-icons/bootstrap-icons.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  color-scheme: dark;
+
+  /* paleta de colores */
+  --tf-blue: #3B82F6;
+  --tf-purple: #A855F7;
+  --tf-cyan: #38BDF8;
+  --tf-darker: #111827;
+  --tf-deep: #0B0F19;
+  --tf-light: #F8FAFC;
+  --tf-muted: #94A3B8;
+  --tf-text-soft: #CBD5E1;
+  --tf-border: rgba(248, 250, 252, 0.1);
+
+  /* gradientes */
+  --tf-gradient: linear-gradient(135deg, var(--tf-cyan) 0%, var(--tf-blue) 45%, var(--tf-purple) 100%);
+  --tf-gradient-hover: linear-gradient(135deg, #60A5FA 0%, #6366F1 45%, #C084FC 100%);
+  --tf-page-background:
+    radial-gradient(circle at 90% 8%, rgba(59, 130, 246, 0.14) 0%, transparent 38%),
+    radial-gradient(circle at 8% 92%, rgba(168, 85, 247, 0.14) 0%, transparent 38%),
+    var(--tf-deep);
+
+  /* Tipografía */
+  --font-main: 'Poppins', sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--tf-page-background);
+  color: var(--tf-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Botón principal con degradado y brillo */
+.tf-btn-primary {
+  background: var(--tf-gradient);
+  border: none;
+  color: var(--tf-light);
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  border-radius: 0.6rem;
+  box-shadow: 0 8px 20px -4px rgba(168, 85, 247, 0.4), 0 4px 12px -2px rgba(59, 130, 246, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.tf-btn-primary:hover,
+.tf-btn-primary:focus {
+  background: var(--tf-gradient-hover);
+  color: #ffffff;
+  box-shadow: 0 12px 24px -4px rgba(168, 85, 247, 0.55), 0 6px 16px -2px rgba(59, 130, 246, 0.45);
+}
+
+/* Botón secundario sutil */
+.btn-secundary-tf {
+  color: var(--tf-muted);
+  border: 1px solid var(--tf-border);
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 0.6rem;
+  transition: all 0.2s ease;
+}
+
+.btn-secundary-tf:hover {
+  color: var(--tf-light);
+  border-color: rgba(59, 130, 246, 0.5);
+  background: rgba(30, 41, 59, 0.85);
+}
+
+/* Etiquetas e Inputs oscuros personalizados */
+.form-label-tf {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--tf-text-soft);
+  margin-bottom: 0.4rem;
+}
+
+.form-input-tf {
+  background-color: rgba(17, 24, 39, 0.85);
+  border: 1px solid var(--tf-border);
+  color: var(--tf-light);
+  border-radius: 0.6rem;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-input-tf:focus {
+  background-color: var(--tf-darker);
+  border-color: var(--tf-blue);
+  color: var(--tf-light);
+}
+
+.form-input-tf::placeholder {
+  color: var(--tf-muted);
+  opacity: 0.6;
+}
+
+/* Modales oscuros de TaskFlow */
+.modal-tf {
+  background-color: var(--tf-darker);
+  border: 1px solid var(--tf-border);
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75);
+}
+
+.modal-tf .modal-header,
+.modal-tf .modal-footer {
+  border-color: var(--tf-border);
+}
+
+.tf-header {
+  background:
+    linear-gradient(#0b0f19, #0b0f19) padding-box,
+    var(--tf-gradient) no-repeat bottom / 100% 2px;
+  box-shadow:
+    0 8px 28px -6px rgba(59, 130, 246, 0.28),
+    0 12px 36px -8px rgba(168, 85, 247, 0.25);
+}
+
+.tf-header-logo {
+  height: 70px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 10px rgba(59, 130, 246, 0.3));
+}
+
+.tf-header-user {
+  font-size: 1rem;
+}
+
+.tf-header-avatar {
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--tf-blue);
+}

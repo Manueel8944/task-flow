@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow</title>
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="stylesheet" href="../styles/global-style.css" />
+    <link rel="stylesheet" href="../styles/dashboard.css" />
+  </head>
+  <body class="text-light">
+    <!-- header -->
+    <nav class="navbar px-4 tf-header sticky-top">
+      <div class="container-fluid">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2 py-0"
+          href="./dashboard.html"
+        >
+          <img src="../assets/logo.png" alt="TaskFlow" class="tf-header-logo" />
+        </a>
+
+        <div class="d-flex align-items-center gap-3">
+          <span
+            class="tf-header-user d-none d-sm-inline-flex align-items-center gap-2 text-secondary"
+          >
+            <i class="bi bi-person-circle tf-header-avatar"></i>
+            <strong id="navigationUserName" class="text-light">Usuario</strong>
+          </span>
+          <button id="logoutButton" class="btn btn-outline-danger btn-sm px-3">
+            <i class="bi bi-box-arrow-right me-1"></i> Salir
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- proyectos -->
+    <main class="container py-5">
+      <div
+        class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4"
+      >
+        <div>
+          <h1 class="h3 fw-bold mb-1">Mis Proyectos</h1>
+          <p class="text-secondary small mb-0">
+            Administra tus tableros propios o colabora en proyectos compartidos
+            contigo.
+          </p>
+        </div>
+
+        <button class="btn tf-btn-primary px-4 py-2" id="newProjectButton">
+          <i class="bi bi-plus-lg me-1"></i> Nuevo proyecto
+        </button>
+      </div>
+
+      <div id="projectsGrid" class="row g-4"></div>
+    </main>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/axios/axios.min.js"></script>
+    <script type="module" src="../js/dashboard.js"></script>
+  </body>
+</html>

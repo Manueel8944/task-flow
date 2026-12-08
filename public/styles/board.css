@@ -1,0 +1,63 @@
+.kanban-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(265px, 1fr));
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+}
+
+.kanban-column {
+  background-color: rgba(15, 23, 42, 0.78);
+  border: 1px solid var(--tf-border);
+  border-radius: 0.9rem;
+  padding: 0.8rem;
+  min-height: 68vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.kanban-column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.6rem;
+  margin-bottom: 0.7rem;
+  border-bottom: 2px solid var(--tf-border);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Tarjeta de incidencia (Issue) */
+.issue-card {
+  background: linear-gradient(160deg, rgba(31, 41, 55, 0.88) 0%, rgba(17, 24, 39, 0.96) 100%);
+  border: 1px solid var(--tf-border);
+  border-radius: 0.7rem;
+  padding: 0.8rem;
+  margin-bottom: 0.7rem;
+  transition: transform 0.15s ease, border-color 0.2s ease;
+  cursor: grab;
+}
+
+.issue-card:hover {
+  border-color: rgba(59, 130, 246, 0.45);
+}
+
+.issue-card:active {
+  cursor: grabbing;
+}
+
+.kanban-ghost {
+  opacity: 0.35;
+  border: 1px dashed var(--tf-cyan);
+}
+
+.task-item {
+  font-size: 0.8rem;
+  color: var(--tf-text-soft);
+  cursor: pointer;
+}
+
+.completed-task {
+  text-decoration: line-through;
+  color: var(--tf-muted);
+}
