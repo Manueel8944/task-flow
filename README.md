@@ -44,7 +44,7 @@
 
    ```bash
    git clone https://github.com/Manueel8944/task-flow
-   cd 4.-Kanban
+   cd task-flow
    ```
 
 2. Instala las dependencias:
